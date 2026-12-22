@@ -15,11 +15,11 @@ jobs:
 
     steps:
      
-       name: Checkout repository
-          uses: actions/checkout@v4
+        name: Checkout repository
+            uses: actions/checkout@v4
      
-       name: Deploy static files
-          uses: JamesIves/github-pages-deploy-action@v4
-          with:
+        name: Deploy static files
+           uses: JamesIves/github-pages-deploy-action@v4
+           with:
            branch: gh-pages
            folder:
